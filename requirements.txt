@@ -1,0 +1,10 @@
+streamlit==1.50.0
+pandas
+numpy
+joblib
+pytesseract
+easyocr
+opencv-python
+Pillow
+shap
+matplotlib
